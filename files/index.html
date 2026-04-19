@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VOYA — Curated World Travel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">VOYA</div>
+    <ul class="nav-links">
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#experiences">Experiences</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Plan Your Journey</a>
+    <button class="hamburger" id="hamburger" aria-label="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#destinations" class="mobile-link">Destinations</a></li>
+      <li><a href="#experiences" class="mobile-link">Experiences</a></li>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1600&q=80')"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1600&q=80')"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1600&q=80')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <p class="hero-tagline reveal">Est. 2014 · Curated Travel Experiences</p>
+      <h1 class="hero-title reveal">
+        <span class="line">The World</span>
+        <span class="line italic">Awaits</span>
+        <span class="line">You.</span>
+      </h1>
+      <p class="hero-sub reveal">Bespoke journeys crafted for the curious soul. <br/>We don't book trips — we design memories.</p>
+      <div class="hero-actions reveal">
+        <a href="#destinations" class="btn-primary">Explore Destinations</a>
+        <a href="#experiences" class="btn-ghost">Our Experiences</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+
+    <div class="hero-counter">
+      <div class="counter-item">
+        <span class="num" data-target="240">0</span><span>+</span>
+        <p>Destinations</p>
+      </div>
+      <div class="counter-item">
+        <span class="num" data-target="18000">0</span><span>+</span>
+        <p>Happy Travelers</p>
+      </div>
+      <div class="counter-item">
+        <span class="num" data-target="10">0</span><span> Yrs</span>
+        <p>Of Excellence</p>
+      </div>
+    </div>
+
+    <div class="hero-slide-controls">
+      <button class="slide-btn active" data-index="0"></button>
+      <button class="slide-btn" data-index="1"></button>
+      <button class="slide-btn" data-index="2"></button>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrapper">
+    <div class="marquee-track">
+      <span>Santorini</span><span class="dot">✦</span>
+      <span>Kyoto</span><span class="dot">✦</span>
+      <span>Patagonia</span><span class="dot">✦</span>
+      <span>Amalfi Coast</span><span class="dot">✦</span>
+      <span>Maldives</span><span class="dot">✦</span>
+      <span>Iceland</span><span class="dot">✦</span>
+      <span>Morocco</span><span class="dot">✦</span>
+      <span>Bali</span><span class="dot">✦</span>
+      <span>Santorini</span><span class="dot">✦</span>
+      <span>Kyoto</span><span class="dot">✦</span>
+      <span>Patagonia</span><span class="dot">✦</span>
+      <span>Amalfi Coast</span><span class="dot">✦</span>
+      <span>Maldives</span><span class="dot">✦</span>
+      <span>Iceland</span><span class="dot">✦</span>
+      <span>Morocco</span><span class="dot">✦</span>
+      <span>Bali</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- DESTINATIONS -->
+  <section class="destinations" id="destinations">
+    <div class="section-header">
+      <p class="section-label">Where to Next?</p>
+      <h2 class="section-title">Handpicked <em>Destinations</em></h2>
+      <p class="section-desc">Each destination is personally vetted by our travel curators — only the extraordinary makes the cut.</p>
+    </div>
+
+    <div class="dest-filter">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="asia">Asia</button>
+      <button class="filter-btn" data-filter="europe">Europe</button>
+      <button class="filter-btn" data-filter="americas">Americas</button>
+      <button class="filter-btn" data-filter="africa">Africa & ME</button>
+    </div>
+
+    <div class="dest-grid" id="dest-grid">
+
+      <div class="dest-card" data-category="europe">
+        <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=600&q=80')"></div>
+        <div class="card-body">
+          <div class="card-tag">Europe</div>
+          <h3>Santorini, Greece</h3>
+          <p>Whitewashed cliffs, volcanic beaches, and sunsets that silence you.</p>
+          <div class="card-footer">
+            <span class="price">From <strong>$2,490</strong></span>
+            <a href="#contact" class="card-link">Book Now →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card featured" data-category="asia">
+        <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600&q=80')"></div>
+        <div class="card-badge">Popular</div>
+        <div class="card-body">
+          <div class="card-tag">Asia</div>
+          <h3>Kyoto, Japan</h3>
+          <p>Ancient temples, bamboo forests, and the quiet art of tea ceremony.</p>
+          <div class="card-footer">
+            <span class="price">From <strong>$3,190</strong></span>
+            <a href="#contact" class="card-link">Book Now →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card" data-category="americas">
+        <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1501854140801-50d01698950b?w=600&q=80')"></div>
+        <div class="card-body">
+          <div class="card-tag">Americas</div>
+          <h3>Patagonia, Chile</h3>
+          <p>Raw wilderness at the edge of the world — glaciers and granite towers.</p>
+          <div class="card-footer">
+            <span class="price">From <strong>$4,200</strong></span>
+            <a href="#contact" class="card-link">Book Now →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card" data-category="africa">
+        <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=600&q=80')"></div>
+        <div class="card-body">
+          <div class="card-tag">Africa</div>
+          <h3>Serengeti, Tanzania</h3>
+          <p>The great migration — two million wildebeest under open African skies.</p>
+          <div class="card-footer">
+            <span class="price">From <strong>$5,800</strong></span>
+            <a href="#contact" class="card-link">Book Now →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card" data-category="europe">
+        <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?w=600&q=80')"></div>
+        <div class="card-body">
+          <div class="card-tag">Europe</div>
+          <h3>Amalfi Coast, Italy</h3>
+          <p>Terraced lemons, sapphire sea, and centuries of coastal beauty.</p>
+          <div class="card-footer">
+            <span class="price">From <strong>$2,850</strong></span>
+            <a href="#contact" class="card-link">Book Now →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card" data-category="asia">
+        <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?w=600&q=80')"></div>
+        <div class="card-body">
+          <div class="card-tag">Asia</div>
+          <h3>Bali, Indonesia</h3>
+          <p>Emerald rice paddies, sacred temples, and otherworldly hospitality.</p>
+          <div class="card-footer">
+            <span class="price">From <strong>$1,990</strong></span>
+            <a href="#contact" class="card-link">Book Now →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EXPERIENCES -->
+  <section class="experiences" id="experiences">
+    <div class="exp-left">
+      <p class="section-label">The VOYA Way</p>
+      <h2 class="section-title">Travel as an <em>Art Form</em></h2>
+      <p>We design journeys that transcend tourism. Each trip is composed like a symphony — each day a movement, each moment a note that lingers long after you return home.</p>
+      <a href="#contact" class="btn-primary">Start Planning</a>
+    </div>
+    <div class="exp-right">
+      <div class="exp-item">
+        <div class="exp-icon">✦</div>
+        <div>
+          <h4>Private Guided Tours</h4>
+          <p>Skip the crowds. Your private guide opens doors no tourist map can show.</p>
+        </div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-icon">◈</div>
+        <div>
+          <h4>Luxury Stays</h4>
+          <p>Curated properties — from cliff-top villas to hidden jungle retreats.</p>
+        </div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-icon">⬡</div>
+        <div>
+          <h4>Cultural Immersion</h4>
+          <p>Cook with locals, learn ancient crafts, and live the culture you came to see.</p>
+        </div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-icon">◎</div>
+        <div>
+          <h4>24/7 Concierge</h4>
+          <p>Wherever you are in the world, we're one call away — always.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <p class="section-label centered">Traveler Stories</p>
+    <h2 class="section-title centered">What Our <em>Explorers</em> Say</h2>
+    <div class="testimonial-carousel" id="testimonial-carousel">
+      <div class="testimonial active">
+        <p>"VOYA didn't book us a trip to Japan — they gave us a new lens on life. Every single detail was perfect."</p>
+        <div class="t-author">
+          <img src="https://i.pravatar.cc/60?img=12" alt="Sarah M." />
+          <span><strong>Sarah M.</strong> — New York, USA</span>
+        </div>
+      </div>
+      <div class="testimonial">
+        <p>"From the first email to the last flight home, every moment felt like it was designed just for us. Truly world-class."</p>
+        <div class="t-author">
+          <img src="https://i.pravatar.cc/60?img=33" alt="Rajan K." />
+          <span><strong>Rajan K.</strong> — Mumbai, India</span>
+        </div>
+      </div>
+      <div class="testimonial">
+        <p>"I've traveled with a dozen agencies. VOYA is the only one I've ever gone back to. Three times now."</p>
+        <div class="t-author">
+          <img src="https://i.pravatar.cc/60?img=47" alt="Elena V." />
+          <span><strong>Elena V.</strong> — Milan, Italy</span>
+        </div>
+      </div>
+    </div>
+    <div class="t-controls">
+      <button class="t-btn" id="t-prev">←</button>
+      <button class="t-btn" id="t-next">→</button>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-img">
+      <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=700&q=80" alt="Travel" />
+      <div class="about-badge">10+ Years of Wonder</div>
+    </div>
+    <div class="about-text">
+      <p class="section-label">Who We Are</p>
+      <h2 class="section-title">Born from a <em>Love of Wandering</em></h2>
+      <p>VOYA was founded in 2014 by a duo of restless explorers who believed travel could be more — more personal, more meaningful, more beautiful. Today, our team of 40+ travel curators spans 6 continents, each an expert in the place they call home.</p>
+      <p>We are not a booking engine. We are storytellers who happen to arrange flights.</p>
+      <div class="about-stats">
+        <div><strong>240+</strong><span>Destinations</span></div>
+        <div><strong>18K+</strong><span>Travelers Served</span></div>
+        <div><strong>40+</strong><span>Expert Curators</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="nl-content">
+      <p class="section-label centered">Stay Inspired</p>
+      <h2>Get Travel <em>Dispatches</em></h2>
+      <p>Stories, hidden gems, and limited deals — delivered to your inbox monthly.</p>
+      <form class="nl-form" id="nl-form">
+        <input type="email" placeholder="Your email address" required id="nl-email" />
+        <button type="submit">Subscribe</button>
+      </form>
+      <p class="nl-note" id="nl-msg"></p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="section-header">
+      <p class="section-label">Let's Talk</p>
+      <h2 class="section-title">Plan Your <em>Dream Journey</em></h2>
+    </div>
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <h3>We'd love to hear from you.</h3>
+        <p>Tell us your dream and we'll make it happen. No itinerary is too ambitious.</p>
+        <div class="info-item">
+          <span>📍</span><p>12 Wanderer's Lane, Notting Hill, London, UK</p>
+        </div>
+        <div class="info-item">
+          <span>📞</span><p>+44 20 7946 0208</p>
+        </div>
+        <div class="info-item">
+          <span>✉️</span><p>hello@voya-travel.com</p>
+        </div>
+        <div class="info-item">
+          <span>🕐</span><p>Mon–Fri, 9AM–7PM GMT</p>
+        </div>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="Your email" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Dream Destination</label>
+          <input type="text" placeholder="Where do you want to go?" />
+        </div>
+        <div class="form-group">
+          <label>Tell Us Your Vision</label>
+          <textarea placeholder="Describe your ideal journey..." rows="5"></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Send My Dream →</button>
+        <p class="form-msg" id="form-msg"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="f-logo">VOYA</div>
+        <p>Curated journeys for the curious. The world is vast — let's explore it together.</p>
+        <div class="socials">
+          <a href="#">IG</a>
+          <a href="#">FB</a>
+          <a href="#">TW</a>
+          <a href="#">YT</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h5>Destinations</h5>
+          <a href="#">Asia Pacific</a>
+          <a href="#">Europe</a>
+          <a href="#">The Americas</a>
+          <a href="#">Africa & ME</a>
+        </div>
+        <div>
+          <h5>Company</h5>
+          <a href="#">About VOYA</a>
+          <a href="#">Our Team</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+        </div>
+        <div>
+          <h5>Support</h5>
+          <a href="#">FAQ</a>
+          <a href="#">Travel Insurance</a>
+          <a href="#">Booking Policy</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 VOYA Travel. All rights reserved.</p>
+      <p>Crafted with ♥ for wanderers.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
